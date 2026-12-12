@@ -3,6 +3,7 @@ import requests
 import json
 import seaborn as sns
 import os
+import datetime
 
 ## UPLOAD DATA INTO JSON ##
 birdkey = os.environ.get("BIRDKEY")
@@ -18,15 +19,40 @@ with open("/workspaces/E-Bird-Take-2/eagle_eye.csv", "w") as file:
    # there's always a loop - for loop
    for dict in bird_json:
 
-
-       # interact with key value pairs
-       # print(dict[date_key], dict[close_key])
-       # string concatenation
        lines.append(dict["comName"] + ", " + dict["locName"] + ", " + str(dict["lat"]) + ", " + str(dict["lng"]) + ", " + dict["obsDt"] + "\n")
-
 
    # reverse the order of our data
    lines = lines[::-1]
   
    # write to a file
    file.writelines(lines)
+
+## APPEND ANY NEW DATA ##
+def append_data():
+   file = open("/workspaces/E-Bird-Take-2/eagle_eye.csv")
+   lines = file.readlines()
+   most_recent = lines[-1].split(",")[-1].strip()
+   file.close()
+
+   # get today's date
+   today = datetime.datetime.now()
+   today = today.strftime("%Y-%m-%d")
+
+   # API call
+   url = "https://api.ebird.org/v2/data/obs/US-UT-005/recent?key=" + str(birdkey)
+
+   request = requests.get(url)
+   stock_json = json.loads(request.text)
+   date_key = "obsDt"
+
+   new_data = []
+
+   for dict in stock_json:
+       if dict[date_key] == most_recent:
+           break
+       new_data.append(dict["comName"] + ", " + dict["locName"] + ", " + str(dict["lat"]) + ", " + str(dict["lng"]) + ", " + dict["obsDt"] + "\n")
+
+
+   new_data = new_data[::-1]
+   file = open("/workspaces/E-Bird-Take-2/eagle_eye.csv", "a")
+   file.writelines(new_data)
