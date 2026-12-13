@@ -6,26 +6,27 @@ import os
 import datetime
 
 ## UPLOAD DATA INTO JSON ##
-birdkey = os.environ.get("BIRDKEY")
-url = "https://api.ebird.org/v2/data/obs/US-UT-005/recent?key=" + str(birdkey) # you will NOT steal my key to bird api
-request = requests.get(url)
-bird_json = json.loads(request.text)
+def upload_data():
+    birdkey = os.environ.get("BIRDKEY")
+    url = "https://api.ebird.org/v2/data/obs/US-UT-005/recent?key=" + str(birdkey) # you will NOT steal my key to bird api
+    request = requests.get(url)
+    bird_json = json.loads(request.text)
 
 ## IMPORT DATA INTO CSV FILE ##
-lines = []
+    lines = []
 
-with open("/workspaces/E-Bird-Take-2/eagle_eye.csv", "w") as file:
-  
-   # there's always a loop - for loop
-   for dict in bird_json:
+    with open("/workspaces/E-Bird-Take-2/eagle_eye.csv", "w") as file:
+    
+    # there's always a loop - for loop
+        for dict in bird_json:
 
-       lines.append(dict["comName"] + ", " + dict["locName"] + ", " + str(dict["lat"]) + ", " + str(dict["lng"]) + ", " + dict["obsDt"] + "\n")
+            lines.append(dict["comName"] + ", " + dict["locName"] + ", " + str(dict["lat"]) + ", " + str(dict["lng"]) + ", " + dict["obsDt"] + "\n")
 
-   # reverse the order of our data
-   lines = lines[::-1]
-  
-   # write to a file
-   file.writelines(lines)
+    # reverse the order of our data
+        lines = lines[::-1]
+    
+    # write to a file
+        file.writelines(lines)
 
 ## APPEND ANY NEW DATA ##
 def append_data():
@@ -56,3 +57,14 @@ def append_data():
    new_data = new_data[::-1]
    file = open("/workspaces/E-Bird-Take-2/eagle_eye.csv", "a")
    file.writelines(new_data)
+
+## VIZUALIZATION 1 - BAR CHART # of sightings ##
+
+
+## VIZUALIZATION 2 - LINE CHART # of sightings over time ##
+
+
+## VIZUALIZATION 3 - HEATMAP # of sightings x location ## 
+
+
+## SAVE KEY FINDINGS INTO JSON
