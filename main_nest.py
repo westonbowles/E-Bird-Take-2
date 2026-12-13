@@ -6,9 +6,8 @@ import os
 import datetime
 import pandas as pd
 import csv
-import folium
-from folium.plugins import heatmap
 import matplotlib.pyplot as plt
+import contextily as ctx
 
 ## UPLOAD DATA INTO JSON ##
 birdkey = os.environ.get("BIRDKEY")
@@ -75,5 +74,26 @@ plt.close()
 
 ## VIZUALIZATION 3 - HEATMAP # of sightings x location ## 
 
+# make sure there are no missing values
+df = df.dropna(subset=["lat", "lng"])
 
-## SAVE KEY FINDINGS INTO JSON
+fig, ax = plt.subplots(figsize=(10,10))
+
+# add heat layer (longitude x, latitude y)
+heat = ax.hexbin(df["lng"], df["lat"], gridsize=25, cmap="hot_r", mincnt=1, alpha=0.7)
+
+# adding a map background
+carto_key = os.environ.get("CARTOKEY")
+print("key found", bool(carto_key))
+url = "https://basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png?key=" + str(carto_key)
+
+ctx.add_basemap(ax, crs="EPSG:4326", source=url, attribution="© OpenStreetMap contributors © CARTO")
+
+fig.colorbar(heat, ax=ax, label="Number of Recordss", shrink=0.7)
+ax.set_title("Recent Bird Sightings")
+ax.set_xlabel("Longitude")
+ax.set_ylabel("Latitude")
+
+fig.savefig("bird_heatmap.png", dpi=200, bbox_inches="tight")
+
+## SAVE KEY FINDINGS INTO JSON ##
