@@ -4,6 +4,8 @@ import json
 import seaborn as sns
 import os
 import datetime
+import pandas as pd
+import csv
 
 ## UPLOAD DATA INTO JSON ##
 birdkey = os.environ.get("BIRDKEY")
@@ -16,18 +18,12 @@ def upload_data():
 ## IMPORT DATA INTO CSV FILE ##
     lines = []
 
-    with open("/workspaces/E-Bird-Take-2/eagle_eye.csv", "w") as file:
-    
-    # there's always a loop - for loop
-        for dict in bird_json:
+    fields = ["comName", "locName", "lat", "lng", "obsDt"]
 
-            lines.append(dict["comName"] + ", " + dict["locName"] + ", " + str(dict["lat"]) + ", " + str(dict["lng"]) + ", " + dict["obsDt"] + "\n")
-
-    # reverse the order of our data
-        lines = lines[::-1]
-    
-    # write to a file
-        file.writelines(lines)
+    with open("/workspaces/E-Bird-Take-2/eagle_eye.csv", "w", newline="") as file:
+        writer = csv.DictWriter(file, fieldnames=fields, extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(bird_json[::-1])
 
 ## APPEND ANY NEW DATA ##
 def append_data():
@@ -58,6 +54,12 @@ def append_data():
    new_data = new_data[::-1]
    file = open("/workspaces/E-Bird-Take-2/eagle_eye.csv", "a")
    file.writelines(new_data)
+
+
+## INITIALIZE PANDAS ##
+upload_data()
+df = pd.read_csv("/workspaces/E-Bird-Take-2/eagle_eye.csv")
+df.info()
 
 ## VIZUALIZATION 1 - BAR CHART # of sightings ##
 
