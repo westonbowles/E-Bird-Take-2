@@ -6,6 +6,8 @@ import os
 import datetime
 import pandas as pd
 import csv
+import folium
+from folium.plugins import heatmap
 
 ## UPLOAD DATA INTO JSON ##
 birdkey = os.environ.get("BIRDKEY")
