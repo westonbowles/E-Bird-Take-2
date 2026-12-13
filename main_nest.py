@@ -64,6 +64,9 @@ df = pd.read_csv("/workspaces/E-Bird-Take-2/eagle_eye.csv")
 df.info()
 
 ## VIZUALIZATION 1 - BAR CHART # of sightings ##
+# create a dictionary to store results
+results = {}
+
 totals = (df.groupby("comName")["howMany"].sum()
         .sort_values(ascending=False)
         .head(10)
@@ -76,6 +79,9 @@ plt.ylabel("")
 
 plt.savefig("top_species.png", dpi=150, bbox_inches="tight")
 plt.close()
+
+# add to results
+results["Most Sighted"] = totals.iloc[0]["comName"]
 
 ## VIZUALIZATION 2 - LINE CHART # of sightings over time ##
 df["obsDt"] = pd.to_datetime(df["obsDt"])
@@ -90,6 +96,9 @@ plt.ylabel("Birds Counted")
 plt.savefig("birds_per_day.png", dpi=150, bbox_inches="tight")
 plt.show()
 
+# add to results
+results["Day w/ the Most Sightings"] = f"{daily.idxmax()}: {daily.max()}"
+
 ## VIZUALIZATION 3 - HEATMAP # of sightings x location ## 
 
 # make sure there are no missing values
@@ -102,7 +111,6 @@ heat = ax.hexbin(df["lng"], df["lat"], gridsize=25, cmap="hot_r", mincnt=1, alph
 
 # adding a map background
 carto_key = os.environ.get("CARTOKEY")
-print("key found", bool(carto_key))
 url = "https://basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png?key=" + str(carto_key)
 
 ctx.add_basemap(ax, crs="EPSG:4326", source=url, attribution="© OpenStreetMap contributors © CARTO")
@@ -114,4 +122,13 @@ ax.set_ylabel("Latitude")
 
 fig.savefig("bird_heatmap.png", dpi=200, bbox_inches="tight")
 
-## SAVE KEY FINDINGS INTO JSON ##
+# add to results
+counts = heat.get_array()
+top = counts.argmax()
+lng, lat = heat.get_offsets()[top]
+
+results["Busiest Location"] = f"The Busiest Location Is at {lat} latitude, {lng} longitude"
+
+## SAVE KEY FINDINGS DICTIONARY INTO A JSON FILE ##
+with open("/workspaces/E-Bird-Take-2/results.json", "w") as file:
+    json.dump(results, file, indent=4)
