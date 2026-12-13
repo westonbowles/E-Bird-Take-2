@@ -6,8 +6,9 @@ import os
 import datetime
 
 ## UPLOAD DATA INTO JSON ##
+birdkey = os.environ.get("BIRDKEY")
+
 def upload_data():
-    birdkey = os.environ.get("BIRDKEY")
     url = "https://api.ebird.org/v2/data/obs/US-UT-005/recent?key=" + str(birdkey) # you will NOT steal my key to bird api
     request = requests.get(url)
     bird_json = json.loads(request.text)
