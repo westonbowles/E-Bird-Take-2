@@ -20,7 +20,7 @@ def upload_data():
 ## IMPORT DATA INTO CSV FILE ##
     lines = []
 
-    fields = ["comName", "locName", "lat", "lng", "obsDt"]
+    fields = ["comName", "locName", "howMany", "lat", "lng", "obsDt"]
 
     with open("/workspaces/E-Bird-Take-2/eagle_eye.csv", "w", newline="") as file:
         writer = csv.DictWriter(file, fieldnames=fields, extrasaction="ignore")
@@ -64,13 +64,31 @@ df = pd.read_csv("/workspaces/E-Bird-Take-2/eagle_eye.csv")
 df.info()
 
 ## VIZUALIZATION 1 - BAR CHART # of sightings ##
-sns.countplot(data=df, y="comName",
-              order=df["comName"].value_counts().index[:10])
-plt.savefig("top_species.png")
+totals = (df.groupby("comName")["howMany"].sum()
+        .sort_values(ascending=False)
+        .head(10)
+        .reset_index())
+
+sns.barplot(data=totals, x="howMany", y="comName")
+plt.title("Specimens Sighted per Species")
+plt.xlabel("Birds Counted")
+plt.ylabel("")
+
+plt.savefig("top_species.png", dpi=150, bbox_inches="tight")
 plt.close()
 
 ## VIZUALIZATION 2 - LINE CHART # of sightings over time ##
+df["obsDt"] = pd.to_datetime(df["obsDt"])
+daily = df.groupby(df["obsDt"].dt.date)["howMany"].sum()
 
+plt.figure(figsize=(10, 5))
+plt.plot(daily.index, daily.values, marker="o")
+plt.title("Total Birds Counted per Day")
+plt.xlabel("")
+plt.ylabel("Birds Counted")
+
+plt.savefig("birds_per_day.png", dpi=150, bbox_inches="tight")
+plt.show()
 
 ## VIZUALIZATION 3 - HEATMAP # of sightings x location ## 
 
