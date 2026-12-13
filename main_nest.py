@@ -8,6 +8,7 @@ import pandas as pd
 import csv
 import folium
 from folium.plugins import heatmap
+import matplotlib.pyplot as plt
 
 ## UPLOAD DATA INTO JSON ##
 birdkey = os.environ.get("BIRDKEY")
@@ -50,7 +51,7 @@ def append_data():
    for dict in stock_json:
        if dict[date_key] == most_recent:
            break
-       new_data.append(dict["comName"] + ", " + dict["locName"] + ", " + str(dict["lat"]) + ", " + str(dict["lng"]) + ", " + dict["obsDt"] + "\n")
+       new_data.append(dict["comName"] + ", " + dict["locName"] + ", " + dict["howMany"] + ", " + str(dict["lat"]) + ", " + str(dict["lng"]) + ", " + dict["obsDt"] + "\n")
 
 
    new_data = new_data[::-1]
@@ -64,7 +65,10 @@ df = pd.read_csv("/workspaces/E-Bird-Take-2/eagle_eye.csv")
 df.info()
 
 ## VIZUALIZATION 1 - BAR CHART # of sightings ##
-
+sns.countplot(data=df, y="comName",
+              order=df["comName"].value_counts().index[:10])
+plt.savefig("top_species.png")
+plt.close()
 
 ## VIZUALIZATION 2 - LINE CHART # of sightings over time ##
 
