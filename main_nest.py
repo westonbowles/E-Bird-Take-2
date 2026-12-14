@@ -42,23 +42,23 @@ def append_data():
    url = "https://api.ebird.org/v2/data/obs/US-UT-005/recent?key=" + str(birdkey)
 
    request = requests.get(url)
-   stock_json = json.loads(request.text)
-   date_key = "obsDt"
+   bird_json = json.loads(request.text)
 
    new_data = []
 
-   for dict in stock_json:
-       if dict[date_key] == most_recent:
-           break
-       new_data.append(dict["comName"] + ", " + dict["locName"] + ", " + dict["howMany"] + ", " + str(dict["lat"]) + ", " + str(dict["lng"]) + ", " + dict["obsDt"] + "\n")
+   for dict in bird_json:
+       if dict["obsDt"] > most_recent:
+          new_data.append([dict["comName"], dict["locName"], dict.get("howMany",1), dict["lat"], dict["lng"], dict["obsDt"]])
 
 
-   new_data = new_data[::-1]
-   file = open("/workspaces/E-Bird-Take-2/eagle_eye.csv", "a")
-   file.writelines(new_data)
+   new_data.sort(key=lambda row: row[-1])
+
+   with open("/workspaces/E-Bird-Take-2/eagle_eye.csv", "a") as file:
+      csv.writer(file).writerows(new_data)
 
 
 ## INITIALIZE PANDAS ##
+append_data()
 upload_data()
 df = pd.read_csv("/workspaces/E-Bird-Take-2/eagle_eye.csv")
 df.info()

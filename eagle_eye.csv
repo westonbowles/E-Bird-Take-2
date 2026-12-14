@@ -15,11 +15,7 @@ Clark's Nutcracker,Logan City Cemetery,1,41.748607,-111.8084613,2026-12-07 10:00
 Snow Goose,Richmond -- Egan Rd,2,41.910709,-111.8556154,2026-12-07 11:31
 Short-eared Owl,Amalga Barrens,1,41.8599089,-111.9320583,2026-12-07 13:25
 Say's Phoebe,La Esquina,1,41.846001,-111.852853,2026-12-08 10:56
-Golden-crowned Kinglet,Utah State Univ. Campus -- Old Main Hill,1,41.7411322,-111.815114,2026-12-09 09:59
 Short-billed Gull,Logan Fish Hatchery Pond,1,41.7361427,-111.8740368,2026-12-09 10:20
-Hairy Woodpecker,Canal Trail,1,41.740738,-111.8050504,2026-12-09 14:35
-Green-winged Teal,"Railroad Trestle Walking Trail, Petersboro US-UT 41.78195, -111.94720",2,41.781953,-111.947196,2026-12-09 14:53
-American Tree Sparrow,Amalga Barrens,4,41.8599089,-111.9320583,2026-12-09 16:03
 Ferruginous Hawk,Logan Fish Hatchery Pond,1,41.7361427,-111.8740368,2026-12-10 10:25
 Iceland Gull,Logan Fish Hatchery Pond,1,41.7361427,-111.8740368,2026-12-10 11:54
 Swamp Sparrow,Logan River--Icon Trail,1,41.7062251,-111.8640697,2026-12-10 14:45
@@ -30,88 +26,93 @@ Hermit Thrush,Canal Trail,1,41.740738,-111.8050504,2026-12-11 15:45
 Northern Pygmy-Owl,Canal Trail,1,41.740738,-111.8050504,2026-12-11 15:45
 Lesser Black-backed Gull,Hyrum Reservoir & SP,1,41.61963,-111.8595,2026-12-11 16:40
 Great Horned Owl,The rook nook,1,41.737473,-111.832519,2026-12-11 18:33
-Merlin,Hyrum--Western Dairy Transport,1,41.6482871,-111.8786239,2026-12-12 08:51
-Brown Creeper,Trapper Park,1,41.7065615,-111.8743372,2026-12-12 10:11
-Greater Scaup,Hyrum SP -- West End of Hyrum Reservoir,5,41.6270558,-111.8695843,2026-12-12 10:39
-Bohemian Waxwing,Hyrum SP -- West End of Hyrum Reservoir,20,41.6270558,-111.8695843,2026-12-12 10:39
-Pine Siskin,Hyrum SP -- West End of Hyrum Reservoir,1,41.6270558,-111.8695843,2026-12-12 10:39
-Cackling Goose,Hyrum SP -- West End of Hyrum Reservoir,12,41.6270558,-111.8695843,2026-12-12 10:39
-Great Blue Heron,Hyrum SP -- West End of Hyrum Reservoir,1,41.6270558,-111.8695843,2026-12-12 10:39
 Cedar Waxwing,Hyrum SP -- West End of Hyrum Reservoir,30,41.6270558,-111.8695843,2026-12-12 10:39
 Common Yellowthroat,Logan River--Icon Trail,1,41.7062251,-111.8640697,2026-12-12 10:54
-Lesser Scaup,Richmond Sewage Lagoons,7,41.924632,-111.8369579,2026-12-12 11:07
-Trumpeter Swan,Richmond Sewage Lagoons,3,41.924632,-111.8369579,2026-12-12 11:07
-Canvasback,Richmond Sewage Lagoons,2,41.924632,-111.8369579,2026-12-12 11:07
-Mourning Dove,"1045 South 830 West, Logan, Utah, US (41.712, -111.856)",2,41.7119791,-111.8563194,2026-12-12 11:17
-Prairie Falcon,Newton Reservoir -- South End Access,1,41.8956649,-111.9734287,2026-12-12 11:34
 Cooper's Hawk,Newton Reservoir -- South End Access,1,41.8956649,-111.9734287,2026-12-12 11:34
-White-crowned Sparrow,795 North 100 West,1,41.746253,-111.836863,2026-12-12 11:35
-Western Meadowlark,Richmond -- Egan Rd,2,41.910709,-111.8556154,2026-12-12 11:47
-Lapland Longspur,Richmond -- Egan Rd,2,41.910709,-111.8556154,2026-12-12 11:47
 Rough-legged Hawk,Richmond -- Egan Rd,1,41.910709,-111.8556154,2026-12-12 11:47
-Sandhill Crane,"875 W Highway 101, Hyrum US-UT",15,41.640766,-111.878113,2026-12-12 12:19
-Bufflehead,Sue's Pond--Logan River Wetlands and Shorebird Playa,9,41.7320355,-111.8809032,2026-12-12 12:24
-Hooded Merganser,Hyrum SP -- West End of Hyrum Reservoir,5,41.6270558,-111.8695843,2026-12-12 12:26
-Townsend's Solitaire,Hyrum SP -- West End of Hyrum Reservoir,1,41.6270558,-111.8695843,2026-12-12 12:26
-Ring-necked Duck,First Dam,1,41.7422935,-111.7898228,2026-12-12 12:50
-Barrow's Goldeneye,First Dam,19,41.7422935,-111.7898228,2026-12-12 12:50
 Western Marsh Wren,Wellsville Reservoir,1,41.6276172,-111.9316721,2026-12-12 13:33
-Pied-billed Grebe,Wellsville Reservoir,2,41.6276172,-111.9316721,2026-12-12 13:33
-Steller's Jay,Wellsville Reservoir,1,41.6276172,-111.9316721,2026-12-12 13:33
-American Coot,Wellsville Reservoir,3,41.6276172,-111.9316721,2026-12-12 13:33
-Horned Lark,Amalga Barrens,5,41.8599089,-111.9320583,2026-12-12 14:08
-American Pipit,Amalga Barrens,19,41.8599089,-111.9320583,2026-12-12 14:08
-Wild Turkey,"(41.7021,-111.9781)",10,41.702103,-111.978079,2026-12-12 14:25
-California Gull,Logan Fish Hatchery Pond,4,41.7361427,-111.8740368,2026-12-12 14:30
-Wilson's Snipe,Logan Fish Hatchery Pond,5,41.7361427,-111.8740368,2026-12-12 14:30
-American Herring Gull,Logan Fish Hatchery Pond,1,41.7361427,-111.8740368,2026-12-12 14:30
-Great-tailed Grackle,Logan Fish Hatchery Pond,10,41.7361427,-111.8740368,2026-12-12 14:30
 Peregrine Falcon,Logan Fish Hatchery Pond,1,41.7361427,-111.8740368,2026-12-12 14:30
-Killdeer,Logan Fish Hatchery Pond,4,41.7361427,-111.8740368,2026-12-12 14:30
 Woodhouse's Scrub-Jay,Canal Trail,1,41.740738,-111.8050504,2026-12-12 14:46
-House Sparrow,Paradise,3,41.5680297,-111.8320154,2026-12-12 14:56
-American Kestrel,"2800–3500 W 6200 N, Amalga US-UT",1,41.845061,-111.906392,2026-12-12 15:26
-Bald Eagle,"2800–3500 W 6200 N, Amalga US-UT",1,41.845061,-111.906392,2026-12-12 15:26
-Northern Harrier,"2800–3500 W 6200 N, Amalga US-UT",1,41.845061,-111.906392,2026-12-12 15:26
-Sharp-shinned Hawk,795 North 100 West,1,41.746253,-111.836863,2026-12-13 08:02
-Red-breasted Nuthatch,795 North 100 West,1,41.746253,-111.836863,2026-12-13 08:02
-Western Grebe,Hyrum SP -- West End of Hyrum Reservoir,1,41.6270558,-111.8695843,2026-12-13 08:33
-Black Scoter,Hyrum SP -- West End of Hyrum Reservoir,1,41.6270558,-111.8695843,2026-12-13 08:33
-Downy Woodpecker,Watkins Yard (private),1,41.7091246,-111.9761109,2026-12-13 08:36
+Hooded Merganser,Hyrum SP -- West End of Hyrum Reservoir,2,41.6270558,-111.8695843,2026-12-13 08:33
 Ruddy Duck,"Hyrum State Park, Hyrum US-UT 41.62076, -111.85273",1,41.620762,-111.852733,2026-12-13 08:43
-Ring-billed Gull,"Hyrum State Park, Hyrum US-UT 41.62076, -111.85273",,41.620762,-111.852733,2026-12-13 08:43
-Redhead,"Hyrum State Park, Hyrum US-UT 41.62076, -111.85273",2,41.620762,-111.852733,2026-12-13 08:43
-Northern Shoveler,"Hyrum State Park, Hyrum US-UT 41.62076, -111.85273",1,41.620762,-111.852733,2026-12-13 08:43
-Northern Pintail,"Hyrum State Park, Hyrum US-UT 41.62076, -111.85273",4,41.620762,-111.852733,2026-12-13 08:43
 Greater White-fronted Goose,"Hyrum State Park, Hyrum US-UT 41.62076, -111.85273",1,41.620762,-111.852733,2026-12-13 08:43
-Gadwall,"Hyrum State Park, Hyrum US-UT 41.62076, -111.85273",20,41.620762,-111.852733,2026-12-13 08:43
-Common Merganser,"Hyrum State Park, Hyrum US-UT 41.62076, -111.85273",2,41.620762,-111.852733,2026-12-13 08:43
-Canada Goose,"Hyrum State Park, Hyrum US-UT 41.62076, -111.85273",200,41.620762,-111.852733,2026-12-13 08:43
-American Wigeon,"Hyrum State Park, Hyrum US-UT 41.62076, -111.85273",8,41.620762,-111.852733,2026-12-13 08:43
-Common Goldeneye,"Hyrum State Park, Hyrum US-UT 41.62076, -111.85273",40,41.620762,-111.852733,2026-12-13 08:43
-Brewer's Blackbird,Hyrum--Western Dairy Transport,100,41.6482871,-111.8786239,2026-12-13 08:49
-Red-winged Blackbird,Hyrum--Western Dairy Transport,50,41.6482871,-111.8786239,2026-12-13 08:49
-Belted Kingfisher,Hyrum--Western Dairy Transport,1,41.6482871,-111.8786239,2026-12-13 08:49
-American Crow,Hyrum--500N Fields,5,41.6442797,-111.8454037,2026-12-13 09:08
-Rock Pigeon,Hyrum--500N Fields,200,41.6442797,-111.8454037,2026-12-13 09:08
-Eurasian Collared-Dove,Hyrum--500N Fields,20,41.6442797,-111.8454037,2026-12-13 09:08
-Song Sparrow,Willow Park (incl. zoo),1,41.718559,-111.8482769,2026-12-13 09:27
-Ruby-crowned Kinglet,Willow Park (incl. zoo),1,41.718559,-111.8482769,2026-12-13 09:27
-Mallard,Willow Park (incl. zoo),1,41.718559,-111.8482769,2026-12-13 09:27
-Red-tailed Hawk,Willow Park (incl. zoo),1,41.718559,-111.8482769,2026-12-13 09:27
-Evening Grosbeak,My Neighborhood,12,41.7312079,-111.8221293,2026-12-13 10:24
-Lesser Goldfinch,My Neighborhood,6,41.7312079,-111.8221293,2026-12-13 10:24
-Ring-necked Pheasant,My Neighborhood,1,41.7312079,-111.8221293,2026-12-13 10:24
-Yellow-rumped Warbler,My Neighborhood,1,41.7312079,-111.8221293,2026-12-13 10:24
-American Robin,My Neighborhood,1,41.7312079,-111.8221293,2026-12-13 10:24
-Spotted Towhee,My Neighborhood,1,41.7312079,-111.8221293,2026-12-13 10:24
-Common Raven,My Neighborhood,1,41.7312079,-111.8221293,2026-12-13 10:24
-Cassin's Finch,My Neighborhood,1,41.7312079,-111.8221293,2026-12-13 10:24
-Black-capped Chickadee,My Neighborhood,2,41.7312079,-111.8221293,2026-12-13 10:24
-Black-billed Magpie,My Neighborhood,2,41.7312079,-111.8221293,2026-12-13 10:24
-American Goldfinch,Watkins Yard (private),22,41.7091246,-111.9761109,2026-12-13 10:46
-European Starling,Watkins Yard (private),20,41.7091246,-111.9761109,2026-12-13 10:46
-Northern Flicker,Watkins Yard (private),1,41.7091246,-111.9761109,2026-12-13 10:46
-Mountain Chickadee,Watkins Yard (private),1,41.7091246,-111.9761109,2026-12-13 10:46
-Dark-eyed Junco,Watkins Yard (private),6,41.7091246,-111.9761109,2026-12-13 10:46
-House Finch,Watkins Yard (private),18,41.7091246,-111.9761109,2026-12-13 10:46
+Lapland Longspur,Richmond -- Egan Rd,1,41.910709,-111.8556154,2026-12-13 08:46
+Common Merganser,First Dam,2,41.7422935,-111.7898228,2026-12-13 09:50
+White-breasted Nuthatch,Bonneville Shoreline Trail (Cache Co.),1,41.756843,-111.784687,2026-12-13 10:17
+Wild Turkey,Bonneville Shoreline Trail (Cache Co.),2,41.756843,-111.784687,2026-12-13 10:17
+Cassin's Finch,My Neighborhood,4,41.7312079,-111.8221293,2026-12-13 10:24
+Black Scoter,Hyrum Reservoir & SP,1,41.61963,-111.8595,2026-12-13 10:43
+Cackling Goose,Hyrum Reservoir & SP,7,41.61963,-111.8595,2026-12-13 10:43
+Western Grebe,Hyrum Reservoir & SP,1,41.61963,-111.8595,2026-12-13 10:43
+Evening Grosbeak,"35 N 100 W, Hyde Park US-UT 41.79993, -111.82223",8,41.799929,-111.822235,2026-12-13 12:03
+Pine Siskin,"35 N 100 W, Hyde Park US-UT 41.79993, -111.82223",5,41.799929,-111.822235,2026-12-13 12:03
+Trumpeter Swan,Richmond Sewage Lagoons,20,41.924632,-111.8369579,2026-12-13 12:04
+Rock Pigeon,Richmond Sewage Lagoons,50,41.924632,-111.8369579,2026-12-13 12:04
+Hairy Woodpecker,Watkins Yard (private),1,41.7091246,-111.9761109,2026-12-13 12:20
+Brown Creeper,Logan River--Icon Trail,1,41.7062251,-111.8640697,2026-12-13 12:37
+Downy Woodpecker,Logan River--Icon Trail,1,41.7062251,-111.8640697,2026-12-13 12:37
+Steller's Jay,Wellsville Reservoir,1,41.6276172,-111.9316721,2026-12-13 12:40
+Pied-billed Grebe,Wellsville Reservoir,2,41.6276172,-111.9316721,2026-12-13 12:40
+Belted Kingfisher,Logan Fish Hatchery Pond,1,41.7361427,-111.8740368,2026-12-13 12:45
+American Herring Gull,Logan Landfill,1,41.7316271,-111.8753028,2026-12-13 12:53
+Horned Lark,Amalga Barrens,15,41.8599089,-111.9320583,2026-12-13 13:07
+Prairie Falcon,Amalga Barrens,2,41.8599089,-111.9320583,2026-12-13 13:07
+Ring-necked Pheasant,Bear River--3800 N Bridge,1,41.800982,-111.9097806,2026-12-13 13:18
+Western Meadowlark,Richmond -- Egan Rd,5,41.910709,-111.8556154,2026-12-13 13:23
+Red-winged Blackbird,Richmond -- Egan Rd,46,41.910709,-111.8556154,2026-12-13 13:23
+American Pipit,Willow Lakes Resort,22,41.710533,-111.86043,2026-12-13 13:36
+Mourning Dove,Willow Lakes Resort,6,41.710533,-111.86043,2026-12-13 13:36
+Killdeer,Willow Lakes Resort,1,41.710533,-111.86043,2026-12-13 13:36
+Greater Scaup,Willow Lakes Resort,1,41.710533,-111.86043,2026-12-13 13:36
+Barrow's Goldeneye,Willow Lakes Resort,4,41.710533,-111.86043,2026-12-13 13:36
+Great Blue Heron,Bud Phelps WMA,1,41.729113,-111.9305992,2026-12-13 14:04
+Brewer's Blackbird,Logan Fish Hatchery Pond,20,41.7361427,-111.8740368,2026-12-13 14:13
+California Gull,Logan Fish Hatchery Pond,100,41.7361427,-111.8740368,2026-12-13 14:13
+Merlin,Merlin Olsen Park,1,41.7304101,-111.8284392,2026-12-13 14:25
+American Coot,Sue's Pond--Logan River Wetlands and Shorebird Playa,4,41.7320355,-111.8809032,2026-12-13 14:43
+American Tree Sparrow,Sue's Pond--Logan River Wetlands and Shorebird Playa,1,41.7320355,-111.8809032,2026-12-13 14:43
+White-crowned Sparrow,Sue's Pond--Logan River Wetlands and Shorebird Playa,2,41.7320355,-111.8809032,2026-12-13 14:43
+Great-tailed Grackle,Logan Costco,10,41.752699,-111.858101,2026-12-13 14:59
+Sandhill Crane,1000 West LDS Church Nibley,12,41.6808671,-111.857054,2026-12-13 15:04
+Golden-crowned Kinglet,Utah State Univ. Campus -- Old Main Hill,3,41.7411322,-111.815114,2026-12-13 16:18
+Wilson's Snipe,airport,,41.7819405,-111.8557816,2026-12-13 16:21
+American Crow,My Backyard,4,41.738487,-111.82128,2026-12-14 07:44
+American Goldfinch,Watkins Yard (private),42,41.7091246,-111.9761109,2026-12-14 08:30
+Spotted Towhee,Watkins Yard (private),1,41.7091246,-111.9761109,2026-12-14 08:30
+European Starling,Watkins Yard (private),25,41.7091246,-111.9761109,2026-12-14 08:30
+Mountain Chickadee,Watkins Yard (private),1,41.7091246,-111.9761109,2026-12-14 08:30
+Northern Flicker,Watkins Yard (private),1,41.7091246,-111.9761109,2026-12-14 08:30
+Red-tailed Hawk,Watertrough Rd Pond,1,41.7651148,-111.9116323,2026-12-14 08:37
+Redhead,Watertrough Rd Pond,1,41.7651148,-111.9116323,2026-12-14 08:37
+Northern Shoveler,Watertrough Rd Pond,15,41.7651148,-111.9116323,2026-12-14 08:37
+Northern Pintail,Watertrough Rd Pond,5,41.7651148,-111.9116323,2026-12-14 08:37
+Northern Harrier,Watertrough Rd Pond,1,41.7651148,-111.9116323,2026-12-14 08:37
+Mallard,Watertrough Rd Pond,25,41.7651148,-111.9116323,2026-12-14 08:37
+Lesser Scaup,Watertrough Rd Pond,15,41.7651148,-111.9116323,2026-12-14 08:37
+Green-winged Teal,Watertrough Rd Pond,100,41.7651148,-111.9116323,2026-12-14 08:37
+Gadwall,Watertrough Rd Pond,80,41.7651148,-111.9116323,2026-12-14 08:37
+Canvasback,Watertrough Rd Pond,1,41.7651148,-111.9116323,2026-12-14 08:37
+Bufflehead,Watertrough Rd Pond,12,41.7651148,-111.9116323,2026-12-14 08:37
+Bald Eagle,Watertrough Rd Pond,1,41.7651148,-111.9116323,2026-12-14 08:37
+Ring-necked Duck,Watertrough Rd Pond,10,41.7651148,-111.9116323,2026-12-14 08:37
+American Kestrel,Sue's Pond--Logan River Wetlands and Shorebird Playa,1,41.7320355,-111.8809032,2026-12-14 08:48
+Song Sparrow,Sue's Pond--Logan River Wetlands and Shorebird Playa,1,41.7320355,-111.8809032,2026-12-14 08:48
+Bohemian Waxwing,Logan City Cemetery,6,41.748607,-111.8084613,2026-12-14 09:08
+Common Raven,Logan City Cemetery,1,41.748607,-111.8084613,2026-12-14 09:08
+Townsend's Solitaire,Utah State Univ. Campus,2,41.7434518,-111.8099213,2026-12-14 09:12
+Black-billed Magpie,Hyrum SP -- West End of Hyrum Reservoir,2,41.6270558,-111.8695843,2026-12-14 09:13
+Red-breasted Nuthatch,Hyrum SP -- West End of Hyrum Reservoir,1,41.6270558,-111.8695843,2026-12-14 09:13
+Ring-billed Gull,Hyrum SP -- West End of Hyrum Reservoir,11,41.6270558,-111.8695843,2026-12-14 09:13
+Eurasian Collared-Dove,Hyrum SP -- West End of Hyrum Reservoir,5,41.6270558,-111.8695843,2026-12-14 09:13
+House Finch,Hyrum SP -- West End of Hyrum Reservoir,5,41.6270558,-111.8695843,2026-12-14 09:13
+House Sparrow,Hyrum SP -- West End of Hyrum Reservoir,1,41.6270558,-111.8695843,2026-12-14 09:13
+Lesser Goldfinch,Hyrum SP -- West End of Hyrum Reservoir,1,41.6270558,-111.8695843,2026-12-14 09:13
+Black-capped Chickadee,Hyrum SP -- West End of Hyrum Reservoir,1,41.6270558,-111.8695843,2026-12-14 09:13
+Common Goldeneye,Hyrum SP -- West End of Hyrum Reservoir,10,41.6270558,-111.8695843,2026-12-14 09:13
+Canada Goose,Hyrum SP -- West End of Hyrum Reservoir,281,41.6270558,-111.8695843,2026-12-14 09:13
+Dark-eyed Junco,Hyrum SP -- West End of Hyrum Reservoir,10,41.6270558,-111.8695843,2026-12-14 09:13
+Sharp-shinned Hawk,Hyrum SP -- West End of Hyrum Reservoir,1,41.6270558,-111.8695843,2026-12-14 09:13
+American Wigeon,Hyrum SP -- West End of Hyrum Reservoir,3,41.6270558,-111.8695843,2026-12-14 09:13
+Ruby-crowned Kinglet,Utah State Univ. Campus,2,41.7434518,-111.8099213,2026-12-14 10:26
+Yellow-rumped Warbler,Utah State Univ. Campus,2,41.7434518,-111.8099213,2026-12-14 10:26
+American Robin,Utah State Univ. Campus,1,41.7434518,-111.8099213,2026-12-14 10:26
